@@ -1,0 +1,50 @@
+							; portfoli.prj
+i:\c\src\portfoli.o\hpc301\bin\hpc301.prg
+
+
+.C[-D_MILAN_=1]      		; 1 = Milan, 0 = EtherNEC Adapter
+
+
+.C[-D__COMPATIBLE_FKT__]
+;.C[-2]									; 68020 Code
+
+.C[-V]        					; FÅrs erzeugen eines reinen Programm
+.L[-V -S=32000]       	; FÅrs erzeugen eines reinen Programm
+
+												; Debugausgaben
+
+
+;.C[-V -Y -Z]						; Programm mit Symbolen
+;.S[-Y]									; Programm mit Symbolen
+;.L[-G -L -Y -S=32000]	; Programm mit Symbolen
+
+.C[-Ii:\c\src\portfoli.o\hpc301\purec\include\]
+
+=              					; list of modules follows...
+pcstartb.o							; Startup Code (Behne)
+
+main.c
+copy.c
+delete.c
+event.c
+director.c
+fat.c
+hilfs.c
+intel.c
+laufwerk.c
+option.c
+sektor.c
+
+ff\ff.c
+ff\diskio.c
+
+romport.s
+
+; Library
+
+
+sys_gem2.lib
+pcstdlib.lib
+pcextlib.lib
+pctos.lib
+pcgem.lib
