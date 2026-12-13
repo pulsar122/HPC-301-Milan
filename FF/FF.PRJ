@@ -1,5 +1,9 @@
 ff.lib
 
+.C[-2]							; 68020 Code
+
+.C[-Ii:\c\src\portfoli.o\hpc301\purec\include\]
+
 =              						; list of modules follows...
 diskio.c
 ff.c
