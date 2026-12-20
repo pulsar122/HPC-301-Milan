@@ -6,7 +6,7 @@ i:\c\src\portfoli.o\hpc301\bin\hpc301.prg
 
 
 .C[-D__COMPATIBLE_FKT__]
-;.C[-2]									; 68020 Code
+.C[-2]									; 68020 Code
 
 .C[-V]        					; FÅrs erzeugen eines reinen Programm
 .L[-V -S=32000]       	; FÅrs erzeugen eines reinen Programm
@@ -24,7 +24,7 @@ i:\c\src\portfoli.o\hpc301\bin\hpc301.prg
 pcstartb.o							; Startup Code (Behne)
 
 main.c
-copy.c
+mc_st.c
 delete.c
 event.c
 director.c

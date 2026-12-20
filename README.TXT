@@ -16,5 +16,4 @@ Befor you change the card close the window.
 
 Gerhard Stoll (gerhard_stoll@gmx.de)
 
-Version 0.02 form 2017-10-0
-7
+Version 0.03 form 2026-12-20
